@@ -1,52 +1,51 @@
 {
   "city": {
-    "eventCount": 274,
-    "lastAttempt": "2026-12-01T02:54:30+01:00",
-    "lastSuccess": "2026-12-01T02:54:45+01:00",
+    "eventCount": 273,
+    "lastAttempt": "2026-12-02T03:12:55+01:00",
+    "lastSuccess": "2026-12-02T03:13:15+01:00",
     "stale": false,
     "status": "ok"
   },
   "fck": {
     "eventCount": 39,
-    "lastAttempt": "2026-12-01T02:54:26+01:00",
-    "lastSuccess": "2026-12-01T02:54:30+01:00",
+    "lastAttempt": "2026-12-02T03:12:51+01:00",
+    "lastSuccess": "2026-12-02T03:12:55+01:00",
     "stale": false,
     "status": "ok"
   },
   "pfalz": {
     "error": "Pfalz.de: keine strukturierten Event-Einträge gefunden",
     "eventCount": 0,
-    "lastAttempt": "2026-12-01T02:54:52+01:00",
+    "lastAttempt": "2026-12-02T03:13:22+01:00",
     "stale": true,
     "status": "error"
   },
   "ramstein": {
     "error": "Ramstein-HTML nicht erkannt oder keine verifizierbaren Termine",
     "eventCount": 0,
-    "lastAttempt": "2026-12-01T02:54:51+01:00",
+    "lastAttempt": "2026-12-02T03:13:20+01:00",
     "stale": true,
     "status": "error"
   },
   "rlp": {
     "eventCount": 6,
-    "lastAttempt": "2026-12-01T02:54:46+01:00",
-    "lastSuccess": "2026-12-01T02:54:51+01:00",
+    "lastAttempt": "2026-12-02T03:13:15+01:00",
+    "lastSuccess": "2026-12-02T03:13:20+01:00",
     "stale": false,
     "status": "ok"
   },
   "sommerswing": {
     "eventCount": 8,
-    "lastAttempt": "2026-12-01T02:54:46+01:00",
-    "lastSuccess": "2026-12-01T02:54:46+01:00",
+    "lastAttempt": "2026-12-02T03:13:15+01:00",
+    "lastSuccess": "2026-12-02T03:13:15+01:00",
     "stale": false,
     "status": "ok"
   },
   "weilerbach": {
-    "error": "Keine lesbaren Weilerbacher Veranstaltungskalender-Artikel",
     "eventCount": 26,
-    "lastAttempt": "2026-12-01T02:54:53+01:00",
-    "lastSuccess": "2026-11-30T09:09:53+01:00",
-    "stale": true,
-    "status": "error"
+    "lastAttempt": "2026-12-02T03:13:23+01:00",
+    "lastSuccess": "2026-12-02T03:13:30+01:00",
+    "stale": false,
+    "status": "ok"
   }
 }
