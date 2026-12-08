@@ -1,50 +1,50 @@
 {
   "city": {
-    "eventCount": 244,
-    "lastAttempt": "2026-12-07T08:59:22+01:00",
-    "lastSuccess": "2026-12-07T08:59:37+01:00",
+    "eventCount": 238,
+    "lastAttempt": "2026-12-08T02:55:52+01:00",
+    "lastSuccess": "2026-12-08T02:56:04+01:00",
     "stale": false,
     "status": "ok"
   },
   "fck": {
     "eventCount": 39,
-    "lastAttempt": "2026-12-07T08:59:18+01:00",
-    "lastSuccess": "2026-12-07T08:59:22+01:00",
+    "lastAttempt": "2026-12-08T02:55:49+01:00",
+    "lastSuccess": "2026-12-08T02:55:52+01:00",
     "stale": false,
     "status": "ok"
   },
   "pfalz": {
     "error": "Pfalz.de: keine strukturierten Event-Einträge gefunden",
     "eventCount": 0,
-    "lastAttempt": "2026-12-07T08:59:44+01:00",
+    "lastAttempt": "2026-12-08T02:56:10+01:00",
     "stale": true,
     "status": "error"
   },
   "ramstein": {
     "error": "Ramstein-HTML nicht erkannt oder keine verifizierbaren Termine",
     "eventCount": 0,
-    "lastAttempt": "2026-12-07T08:59:42+01:00",
+    "lastAttempt": "2026-12-08T02:56:08+01:00",
     "stale": true,
     "status": "error"
   },
   "rlp": {
     "eventCount": 6,
-    "lastAttempt": "2026-12-07T08:59:38+01:00",
-    "lastSuccess": "2026-12-07T08:59:42+01:00",
+    "lastAttempt": "2026-12-08T02:56:05+01:00",
+    "lastSuccess": "2026-12-08T02:56:08+01:00",
     "stale": false,
     "status": "ok"
   },
   "sommerswing": {
     "eventCount": 8,
-    "lastAttempt": "2026-12-07T08:59:37+01:00",
-    "lastSuccess": "2026-12-07T08:59:38+01:00",
+    "lastAttempt": "2026-12-08T02:56:04+01:00",
+    "lastSuccess": "2026-12-08T02:56:05+01:00",
     "stale": false,
     "status": "ok"
   },
   "weilerbach": {
     "eventCount": 26,
-    "lastAttempt": "2026-12-07T08:59:45+01:00",
-    "lastSuccess": "2026-12-07T08:59:54+01:00",
+    "lastAttempt": "2026-12-08T02:56:12+01:00",
+    "lastSuccess": "2026-12-08T02:56:20+01:00",
     "stale": false,
     "status": "ok"
   }
