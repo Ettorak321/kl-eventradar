@@ -1,50 +1,50 @@
 {
   "city": {
-    "eventCount": 196,
-    "lastAttempt": "2026-12-16T06:54:32+01:00",
-    "lastSuccess": "2026-12-16T06:54:43+01:00",
+    "eventCount": 195,
+    "lastAttempt": "2026-12-16T18:08:00+01:00",
+    "lastSuccess": "2026-12-16T18:08:09+01:00",
     "stale": false,
     "status": "ok"
   },
   "fck": {
     "eventCount": 45,
-    "lastAttempt": "2026-12-16T06:54:29+01:00",
-    "lastSuccess": "2026-12-16T06:54:32+01:00",
+    "lastAttempt": "2026-12-16T18:07:57+01:00",
+    "lastSuccess": "2026-12-16T18:08:00+01:00",
     "stale": false,
     "status": "ok"
   },
   "pfalz": {
-    "error": "Pfalz.de: keine strukturierten Event-Einträge gefunden",
+    "error": "Abruf fehlgeschlagen (https://www.pfalz.de/de/veranstaltungen-im-landkreis-kaiserslautern): 404 Client Error: Not Found for url: https://www.pfalz.de/de/veranstaltungen-im-landkreis-kaiserslautern",
     "eventCount": 0,
-    "lastAttempt": "2026-12-16T06:54:51+01:00",
+    "lastAttempt": "2026-12-16T18:08:16+01:00",
     "stale": true,
     "status": "error"
   },
   "ramstein": {
     "error": "Ramstein-HTML nicht erkannt oder keine verifizierbaren Termine",
     "eventCount": 0,
-    "lastAttempt": "2026-12-16T06:54:49+01:00",
+    "lastAttempt": "2026-12-16T18:08:13+01:00",
     "stale": true,
     "status": "error"
   },
   "rlp": {
     "eventCount": 6,
-    "lastAttempt": "2026-12-16T06:54:44+01:00",
-    "lastSuccess": "2026-12-16T06:54:49+01:00",
+    "lastAttempt": "2026-12-16T18:08:10+01:00",
+    "lastSuccess": "2026-12-16T18:08:13+01:00",
     "stale": false,
     "status": "ok"
   },
   "sommerswing": {
     "eventCount": 8,
-    "lastAttempt": "2026-12-16T06:54:43+01:00",
-    "lastSuccess": "2026-12-16T06:54:44+01:00",
+    "lastAttempt": "2026-12-16T18:08:09+01:00",
+    "lastSuccess": "2026-12-16T18:08:10+01:00",
     "stale": false,
     "status": "ok"
   },
   "weilerbach": {
     "eventCount": 26,
-    "lastAttempt": "2026-12-16T06:54:52+01:00",
-    "lastSuccess": "2026-12-16T06:54:59+01:00",
+    "lastAttempt": "2026-12-16T18:08:17+01:00",
+    "lastSuccess": "2026-12-16T18:08:30+01:00",
     "stale": false,
     "status": "ok"
   }
