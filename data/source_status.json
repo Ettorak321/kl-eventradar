@@ -1,50 +1,50 @@
 {
   "city": {
-    "eventCount": 168,
-    "lastAttempt": "2026-12-20T18:16:20+01:00",
-    "lastSuccess": "2026-12-20T18:16:28+01:00",
+    "eventCount": 160,
+    "lastAttempt": "2026-12-20T22:31:02+01:00",
+    "lastSuccess": "2026-12-20T22:31:10+01:00",
     "stale": false,
     "status": "ok"
   },
   "fck": {
     "eventCount": 49,
-    "lastAttempt": "2026-12-20T18:16:17+01:00",
-    "lastSuccess": "2026-12-20T18:16:20+01:00",
+    "lastAttempt": "2026-12-20T22:31:00+01:00",
+    "lastSuccess": "2026-12-20T22:31:02+01:00",
     "stale": false,
     "status": "ok"
   },
   "pfalz": {
     "error": "Abruf fehlgeschlagen (https://www.pfalz.de/de/veranstaltungen-im-landkreis-kaiserslautern): 404 Client Error: Not Found for url: https://www.pfalz.de/de/veranstaltungen-im-landkreis-kaiserslautern",
     "eventCount": 0,
-    "lastAttempt": "2026-12-20T18:16:34+01:00",
+    "lastAttempt": "2026-12-20T22:31:16+01:00",
     "stale": true,
     "status": "error"
   },
   "ramstein": {
     "error": "Ramstein-HTML nicht erkannt oder keine verifizierbaren Termine",
     "eventCount": 0,
-    "lastAttempt": "2026-12-20T18:16:32+01:00",
+    "lastAttempt": "2026-12-20T22:31:14+01:00",
     "stale": true,
     "status": "error"
   },
   "rlp": {
     "eventCount": 6,
-    "lastAttempt": "2026-12-20T18:16:29+01:00",
-    "lastSuccess": "2026-12-20T18:16:32+01:00",
+    "lastAttempt": "2026-12-20T22:31:11+01:00",
+    "lastSuccess": "2026-12-20T22:31:14+01:00",
     "stale": false,
     "status": "ok"
   },
   "sommerswing": {
     "eventCount": 8,
-    "lastAttempt": "2026-12-20T18:16:28+01:00",
-    "lastSuccess": "2026-12-20T18:16:29+01:00",
+    "lastAttempt": "2026-12-20T22:31:10+01:00",
+    "lastSuccess": "2026-12-20T22:31:11+01:00",
     "stale": false,
     "status": "ok"
   },
   "weilerbach": {
     "eventCount": 26,
-    "lastAttempt": "2026-12-20T18:16:35+01:00",
-    "lastSuccess": "2026-12-20T18:16:43+01:00",
+    "lastAttempt": "2026-12-20T22:31:17+01:00",
+    "lastSuccess": "2026-12-20T22:31:24+01:00",
     "stale": false,
     "status": "ok"
   }
