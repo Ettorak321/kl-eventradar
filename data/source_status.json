@@ -1,50 +1,50 @@
 {
   "city": {
     "eventCount": 151,
-    "lastAttempt": "2026-12-24T23:48:55+01:00",
-    "lastSuccess": "2026-12-24T23:49:02+01:00",
+    "lastAttempt": "2026-12-25T06:53:26+01:00",
+    "lastSuccess": "2026-12-25T06:53:34+01:00",
     "stale": false,
     "status": "ok"
   },
   "fck": {
     "eventCount": 49,
-    "lastAttempt": "2026-12-24T23:48:52+01:00",
-    "lastSuccess": "2026-12-24T23:48:55+01:00",
+    "lastAttempt": "2026-12-25T06:53:23+01:00",
+    "lastSuccess": "2026-12-25T06:53:26+01:00",
     "stale": false,
     "status": "ok"
   },
   "pfalz": {
     "error": "Abruf fehlgeschlagen (https://www.pfalz.de/de/veranstaltungen-im-landkreis-kaiserslautern): 404 Client Error: Not Found for url: https://www.pfalz.de/de/veranstaltungen-im-landkreis-kaiserslautern",
     "eventCount": 0,
-    "lastAttempt": "2026-12-24T23:49:08+01:00",
+    "lastAttempt": "2026-12-25T06:53:39+01:00",
     "stale": true,
     "status": "error"
   },
   "ramstein": {
     "error": "Ramstein-HTML nicht erkannt oder keine verifizierbaren Termine",
     "eventCount": 0,
-    "lastAttempt": "2026-12-24T23:49:06+01:00",
+    "lastAttempt": "2026-12-25T06:53:37+01:00",
     "stale": true,
     "status": "error"
   },
   "rlp": {
     "eventCount": 6,
-    "lastAttempt": "2026-12-24T23:49:03+01:00",
-    "lastSuccess": "2026-12-24T23:49:06+01:00",
+    "lastAttempt": "2026-12-25T06:53:34+01:00",
+    "lastSuccess": "2026-12-25T06:53:37+01:00",
     "stale": false,
     "status": "ok"
   },
   "sommerswing": {
     "eventCount": 8,
-    "lastAttempt": "2026-12-24T23:49:02+01:00",
-    "lastSuccess": "2026-12-24T23:49:03+01:00",
+    "lastAttempt": "2026-12-25T06:53:34+01:00",
+    "lastSuccess": "2026-12-25T06:53:34+01:00",
     "stale": false,
     "status": "ok"
   },
   "weilerbach": {
     "eventCount": 15,
-    "lastAttempt": "2026-12-24T23:49:09+01:00",
-    "lastSuccess": "2026-12-24T23:49:16+01:00",
+    "lastAttempt": "2026-12-25T06:53:40+01:00",
+    "lastSuccess": "2026-12-25T06:53:48+01:00",
     "stale": false,
     "status": "ok"
   }
